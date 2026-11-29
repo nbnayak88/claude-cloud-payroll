@@ -21,6 +21,8 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Apply the approved SuccessLabs Academy logo
+        run: python3 tools/update-sla-logo.py .
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
